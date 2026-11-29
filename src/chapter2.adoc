@@ -257,7 +257,7 @@ The structure of the RQSC is described in <<RQSC_TABLE>>.
 |===
 |Field {set:cellbgcolor:green}|Byte Length|Byte Offset|Description
 4+<|{set:cellbgcolor:!}  *Resource ID Type [2 - Memory-Side Cache]*
-<| Cache Level                 |4   |4   <a|The Cache Level of the Memory Side Cache
+<| Cache Level                 |4   |0   <a|The Cache Level of the Memory Side Cache
                                             as identified by bits [7:4] of Cache
                                             Attributes structure from the corresponding
                                             Memory Side Cache Information Structure
